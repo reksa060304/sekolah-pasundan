@@ -21,7 +21,9 @@
                 @foreach ($menu as $item)
                     <a href="#">{{ $item }}</a>
                 @endforeach
-                <x-tombol jenis="accent">Daftar Sekarang</x-tombol>
+                <<div class="hidden lg:block">
+                    <x-tombol jenis="accent">Daftar Sekarang</x-tombol>
+                </div>
             </nav>
         </details>
     </div>
